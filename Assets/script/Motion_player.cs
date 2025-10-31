@@ -23,14 +23,14 @@ public class Motion_player : MonoBehaviour
         float z = 0f;
 
         if (Keyboard.current.aKey.isPressed || Keyboard.current.leftArrowKey.isPressed)
-            x = -1f;
+            z = 1f;
         else if (Keyboard.current.dKey.isPressed || Keyboard.current.rightArrowKey.isPressed)
-            x = 1f;
+            z = -1f;
 
         if (Keyboard.current.sKey.isPressed || Keyboard.current.downArrowKey.isPressed)
-            z = -1f;
+            x = -1f;
         else if (Keyboard.current.wKey.isPressed || Keyboard.current.upArrowKey.isPressed)
-            z = 1f;
+            x = 1f;
 
         // --- MOVIMENTO ---
         Vector3 move = transform.right * x + transform.forward * z;
